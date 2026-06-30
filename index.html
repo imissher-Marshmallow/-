@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1e1e2e;
+        }
+        .play-btn {
+            width: 0;
+            height: 0;
+            border-top: 50px solid transparent;
+            border-bottom: 50px solid transparent;
+            border-left: 80px solid #cba6f7;
+            cursor: pointer;
+            background: transparent;
+            padding: 0;
+            border-right: none;
+            transition: border-left-color 0.2s ease;
+        }
+        .play-btn:hover, .play-btn:active {
+            border-left-color: #b4befe;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="play-btn" onclick="playAudio()"></button>
+
+    <audio id="myAudio" src="rr.mp3" preload="auto"></audio>
+
+    <script>
+        function playAudio() {
+            var audio = document.getElementById("myAudio");
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>
